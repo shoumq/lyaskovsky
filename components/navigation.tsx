@@ -5,8 +5,8 @@ import { usePathname } from 'next/navigation';
 
 export const links = [
   { label: 'Услуги', href: '/services' },
-  { label: 'Подход', href: '/#approach' },
-  { label: 'О компании', href: '/about' },
+  { label: 'Как работаем', href: '/#approach' },
+  { label: 'Об агентстве', href: '/about' },
   { label: 'Контакты', href: '/contacts' },
 ];
 
@@ -18,6 +18,6 @@ export function isCurrentPage(pathname: string, href: string) {
 export function DesktopNav() {
   const pathname = usePathname();
   return <nav className="desktop-nav" aria-label="Основная навигация">
-    {links.map(({ label, href }) => <Link key={href} href={href} aria-current={isCurrentPage(pathname, href) ? 'page' : undefined}>{label}</Link>)}
+    {links.map(({ label, href }) => <Link key={href} href={href} prefetch={href === '/services' || href === '/about' ? false : undefined} aria-current={isCurrentPage(pathname, href) ? 'page' : undefined}>{label}</Link>)}
   </nav>;
 }

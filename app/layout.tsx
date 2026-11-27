@@ -2,6 +2,7 @@ import type { Metadata } from 'next';
 import { Manrope } from 'next/font/google';
 import './globals.css';
 import './experience.css';
+import './redesign.css';
 import { Header, Footer } from '@/components/chrome';
 import { siteUrl } from '@/content';
 const manrope=Manrope({subsets:['latin','cyrillic'],display:'swap',variable:'--font-manrope'});

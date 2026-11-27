@@ -1,5 +1,6 @@
 import type { Metadata } from 'next';
 import { ContactBand, Label } from '@/components/chrome';
+import { founderBio } from '@/content';
 import { DeliveryJourney } from '@/components/delivery-journey';
 
 export const metadata: Metadata = {
@@ -30,6 +31,11 @@ export default function About() {
         <Label>О КОМПАНИИ</Label>
         <h1>Системный взгляд на технологии.</h1>
         <p>LYASKOVSKY - IT-консалтинг и разработка программного обеспечения для бизнеса.</p>
+      </section>
+
+      <section className="shell home-section home-split home-founder" aria-labelledby="about-founder">
+        <h2 id="about-founder">Андрей Лясковский</h2>
+        <p>{founderBio}</p>
       </section>
 
       <section className="section-pad shell editorial-grid about-position">

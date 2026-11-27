@@ -21,19 +21,14 @@ export default function Services() {
       </section>
       <section className="shell services-selector"><h2 className="section-title">Начните с вашей задачи</h2><SolutionFinder/></section>
       <section className="shell page-list" aria-label="Услуги LYASKOVSKY">
-        {services.map((service, i) => (
-          <article className="detail-row" key={service.slug}>
-            <span>{String(i + 1).padStart(2, '0')}</span>
+        {services.map(service => (
+          <article className="detail-row service-catalog-row" key={service.slug}>
             <div>
               <h2>{service.title}</h2>
               <p>{service.short}</p>
               <p className="detail-more">{service.detail}</p>
             </div>
-            {i < 4 ? (
-              <Link href={`/services/${service.slug}`} aria-label={`Подробнее: ${service.title}`}>Подробнее <ArrowUpRightIcon/></Link>
-            ) : (
-              <Link href="/contacts" aria-label={`Обсудить: ${service.title}`}>Обсудить <ArrowUpRightIcon/></Link>
-            )}
+            <Link href={`/services/${service.slug}`} aria-label={`Подробнее: ${service.title}`}>Подробнее <ArrowUpRightIcon /></Link>
           </article>
         ))}
       </section>

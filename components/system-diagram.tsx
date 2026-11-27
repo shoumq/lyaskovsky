@@ -30,6 +30,6 @@ export function SystemDiagram({initialScenario=0}:{initialScenario?:number}) {
       <span className="map-boundary">Контур приложения / доступ по ролям</span>
     </div>
     <div className="architecture-explain" id="architecture-detail" aria-live="polite"><span className="detail-pin"/><div><h3>{nodes[active].title}</h3><p>{nodes[active].text}</p></div></div>
-    <div className="architecture-scenario"><button type="button" aria-label="Повторить поток данных" onClick={()=>setPulse(p=>p+1)}>↻</button><p>{selected.text}</p></div>
+    <div className="architecture-scenario"><button type="button" aria-label="Повторить поток данных" onClick={()=>setPulse(p=>p+1)}><span aria-hidden="true">↻</span></button><p>{selected.text}</p></div>
   </div>;
 }

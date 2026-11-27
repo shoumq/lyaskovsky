@@ -12,6 +12,7 @@ import (
 	"strings"
 	"sync"
 	"time"
+	"unicode/utf8"
 
 	"github.com/jackc/pgx/v5/pgxpool"
 )
@@ -67,7 +68,7 @@ var phoneRx = regexp.MustCompile(`^[+\d\s()\-]{7,25}$`)
 var allowed = map[string]bool{"IT-консалтинг": true, "Разработка программного обеспечения": true, "Автоматизация процессов": true, "Системная интеграция": true, "Искусственный интеллект": true, "Техническое сопровождение": true}
 
 func valid(v lead) bool {
-	return len(strings.TrimSpace(v.Name)) >= 2 && len(v.Name) <= 120 && len(v.Company) <= 180 && len(v.Email) <= 254 && emailRx.MatchString(v.Email) && (v.Phone == "" || phoneRx.MatchString(v.Phone)) && (v.Service == "" || allowed[v.Service]) && len(strings.TrimSpace(v.Message)) >= 20 && len(v.Message) <= 5000 && v.Consent
+	return utf8.RuneCountInString(strings.TrimSpace(v.Name)) >= 2 && utf8.RuneCountInString(v.Name) <= 120 && utf8.RuneCountInString(v.Company) <= 180 && len(v.Email) <= 254 && emailRx.MatchString(v.Email) && (v.Phone == "" || phoneRx.MatchString(v.Phone)) && (v.Service == "" || allowed[v.Service]) && utf8.RuneCountInString(strings.TrimSpace(v.Message)) >= 20 && utf8.RuneCountInString(v.Message) <= 5000 && v.Consent
 }
 func ipFromRequest(r *http.Request) string {
 	if forwarded := net.ParseIP(r.Header.Get("X-Real-IP")); forwarded != nil {
@@ -100,7 +101,7 @@ func leadHandler(db *pgxpool.Pool, limit *limiter) http.HandlerFunc {
 			jsonReply(w, http.StatusUnsupportedMediaType, reply{Error: "Неверный формат данных."})
 			return
 		}
-		r.Body = http.MaxBytesReader(w, r.Body, 16<<10)
+		r.Body = http.MaxBytesReader(w, r.Body, 32<<10)
 		var v lead
 		dec := json.NewDecoder(r.Body)
 		dec.DisallowUnknownFields()
