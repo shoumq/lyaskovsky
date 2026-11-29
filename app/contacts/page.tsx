@@ -17,7 +17,7 @@ export default async function Contacts({ searchParams }: {
   return (
     <main id="main-content" className="shell contact-layout">
       <div className="contact-aside">
-        <h1 className="section-title" id="estimate" tabIndex={-1}>Получить оценку проекта</h1>
+        <h1 className="section-title" id="estimate" tabIndex={-1}>Обсудим вашу задачу</h1>
         <p>Расскажите, что хотите изменить и как работаете сейчас. Уточним детали по почте. Готовить техническое задание для первого обращения не нужно.</p>
         {contactEmail && <a href={`mailto:${contactEmail}`}>{contactEmail}</a>}
         {contactPhone && <a href={`tel:${contactPhone.replace(/[^+\d]/g, '')}`}>{contactPhone}</a>}

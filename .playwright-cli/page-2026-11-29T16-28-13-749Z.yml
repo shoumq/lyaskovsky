@@ -1,0 +1,217 @@
+- generic [active] [ref=e1]:
+  - link "К содержимому" [ref=e2] [cursor=pointer]:
+    - /url: "#main-content"
+  - banner [ref=e3]:
+    - generic [ref=e4]:
+      - link "LYASKOVSKY - главная" [ref=e5] [cursor=pointer]:
+        - /url: /
+        - text: LYASKOVSKY
+        - generic [ref=e6]: .
+      - navigation "Основная навигация" [ref=e7]:
+        - link "Услуги" [ref=e8] [cursor=pointer]:
+          - /url: /services
+        - link "Как работаем" [ref=e9] [cursor=pointer]:
+          - /url: /#approach
+        - link "Об агентстве" [ref=e10] [cursor=pointer]:
+          - /url: /about
+        - link "Контакты" [ref=e11] [cursor=pointer]:
+          - /url: /contacts
+      - link "Получить оценку проекта" [ref=e12] [cursor=pointer]:
+        - /url: /#estimate
+  - main [ref=e16]:
+    - region "Разрабатываем веб-сервисы и AI-решения для бизнеса" [ref=e18]:
+      - generic [ref=e19]:
+        - heading "Разрабатываем веб-сервисы и AI-решения для бизнеса" [level=1] [ref=e20]:
+          - generic [ref=e21]: Разрабатываем
+          - generic [ref=e22]: веб-сервисы и AI-решения
+          - generic [ref=e23]: для бизнеса
+        - paragraph [ref=e24]: Запускаем первые версии цифровых продуктов, связываем заказы с CRM и внедряем AI-поиск по документам компании.
+        - link "Получить оценку проекта" [ref=e25] [cursor=pointer]:
+          - /url: "#estimate"
+        - paragraph [ref=e28]: Можно без ТЗ. Уточним задачу по почте и оценим объём, сроки и стоимость.
+      - img "Ноутбук с интерфейсом корпоративной системы" [ref=e29]
+    - region "Что нужно разработать?" [ref=e30]:
+      - generic [ref=e31]:
+        - heading "Что нужно разработать?" [level=2] [ref=e32]
+        - img "Панель управления с графиком и сводкой показателей" [ref=e33]
+        - link "Все услуги" [ref=e34] [cursor=pointer]:
+          - /url: /services
+      - list [ref=e39]:
+        - listitem [ref=e40]:
+          - link [ref=e41] [cursor=pointer]:
+            - /url: /services/software-development#web
+            - heading "Веб-приложения" [level=3] [ref=e42]
+            - paragraph [ref=e43]: Личный кабинет, сервис для клиентов или первая версия продукта, которую можно дать пользователям.
+        - listitem [ref=e46]:
+          - link [ref=e47] [cursor=pointer]:
+            - /url: /services/software-development#systems
+            - heading "Корпоративные системы" [level=3] [ref=e48]
+            - paragraph [ref=e49]: Заявки и согласования в одном месте. Видно, кто отвечает за следующий шаг и где задержалась работа.
+        - listitem [ref=e52]:
+          - link [ref=e53] [cursor=pointer]:
+            - /url: /services/ai
+            - heading "AI и автоматизация" [level=3] [ref=e54]
+            - paragraph [ref=e55]: Поиск по внутренним документам со ссылками на источники. Качество ответов проверяем на вопросах вашей команды.
+        - listitem [ref=e58]:
+          - link [ref=e59] [cursor=pointer]:
+            - /url: /services/software-development#backend
+            - heading "API и серверная разработка" [level=3] [ref=e60]
+            - paragraph [ref=e61]: "Серверная часть приложения: от хранения данных и прав доступа до API для партнёров."
+        - listitem [ref=e64]:
+          - link [ref=e65] [cursor=pointer]:
+            - /url: /services/system-integration
+            - heading "Интеграция систем" [level=3] [ref=e66]
+            - paragraph [ref=e67]: Заказы с сайта попадают в CRM без ручного ввода. Остатки и статусы обновляются из учётной системы.
+    - generic [ref=e71]:
+      - generic [ref=e72]:
+        - heading "Примеры решений" [level=2] [ref=e73]
+        - paragraph [ref=e74]: Интерактивные концепты на учебных данных. Выберите сценарий и попробуйте его в работе.
+      - generic [ref=e75]:
+        - generic [ref=e76]:
+          - text: Рабочая область
+          - generic [ref=e80]: Демо
+        - generic [ref=e81]:
+          - button "Управление заявками" [pressed] [ref=e82] [cursor=pointer]
+          - button "AI-поиск" [ref=e83] [cursor=pointer]
+          - button "Автоматизация" [ref=e84] [cursor=pointer]
+        - heading "Заявка на закупку" [level=3] [ref=e85]
+        - table "Реестр внутренних заявок" [ref=e86]:
+          - caption [ref=e87]: Реестр внутренних заявок
+          - rowgroup [ref=e88]:
+            - row [ref=e89]:
+              - columnheader "Заявка" [ref=e90]
+              - columnheader "Ответственный" [ref=e91]
+              - columnheader "Статус" [ref=e92]
+          - rowgroup [ref=e93]:
+            - row [ref=e94]:
+              - rowheader "Монитор для рабочего места" [ref=e95]
+              - cell "Руководитель отдела" [ref=e96]
+              - cell "На согласовании" [ref=e97]
+            - row [ref=e98]:
+              - rowheader "Доступ к базе знаний" [ref=e99]
+              - cell "Администратор" [ref=e100]
+              - cell "В работе" [ref=e101]
+            - row [ref=e102]:
+              - rowheader "Лицензия редактора" [ref=e103]
+              - cell "ИТ-отдел" [ref=e104]
+              - cell "Черновик" [ref=e105]
+        - button "Согласовать заявку" [ref=e106] [cursor=pointer]
+    - generic [ref=e107]:
+      - figure "Приложение Бизнес-логика Данные Инфраструктура" [ref=e108]:
+        - generic [ref=e109]:
+          - generic [ref=e110]: Приложение
+          - generic [ref=e111]: Бизнес-логика
+          - generic [ref=e112]: Данные
+          - generic [ref=e113]: Инфраструктура
+      - generic [ref=e114]:
+        - heading "Как устроена система" [level=2] [ref=e115]
+        - generic [ref=e116]:
+          - term [ref=e117]: Серверная архитектура
+          - definition [ref=e118]: Сервер хранит данные и проверяет, кто может их просматривать и менять.
+          - term [ref=e119]: Распределённые системы
+          - definition [ref=e120]: Долгие задачи выполняются отдельно, чтобы люди могли продолжать работу.
+          - term [ref=e121]: Интеграции
+          - definition [ref=e122]: Сайт, CRM и учётная система обмениваются заказами и статусами через API.
+          - term [ref=e123]: Надёжность и рост
+          - definition [ref=e124]: Очереди помогают пережить сбой связи, а дополнительные обработчики — справиться с ростом числа заказов.
+    - region "Андрей Лясковский" [ref=e125]:
+      - generic [ref=e126]:
+        - heading "Андрей Лясковский" [level=2] [ref=e127]
+        - paragraph [ref=e128]: Основатель LYASKOVSKY
+      - generic [ref=e129]:
+        - paragraph [ref=e130]: Специализируется на серверной разработке и инфраструктуре. В его профессиональном опыте — работа в Сбере и разработка корпоративных систем в экосистеме РЖД.
+        - group [ref=e131]:
+          - generic "Пример инженерного решения" [ref=e132] [cursor=pointer]
+        - link "Об агентстве" [ref=e133] [cursor=pointer]:
+          - /url: /about
+    - region "Как работаем" [ref=e138]:
+      - heading "Как работаем" [level=2] [ref=e139]
+      - list [ref=e140]:
+        - listitem [ref=e141]:
+          - generic [ref=e142]: "01"
+          - heading "Разбираем задачу" [level=3] [ref=e144]
+          - paragraph [ref=e145]: Вы рассказываете, кто будет пользоваться системой и что сегодня занимает лишнее время. Вместе формулируем сценарий, по которому можно проверить результат.
+        - listitem [ref=e146]:
+          - generic [ref=e147]: "02"
+          - heading "Определяем первую версию" [level=3] [ref=e149]
+          - paragraph [ref=e150]: Фиксируем функции, интеграции и ограничения. Вы получаете предварительную оценку и видите, какие допущения влияют на сроки и стоимость.
+        - listitem [ref=e151]:
+          - generic [ref=e152]: "03"
+          - heading "Разрабатываем и проверяем" [level=3] [ref=e154]
+          - paragraph [ref=e155]: Показываем рабочие сценарии по мере готовности. Сверяем результат с согласованными требованиями, проверяем права доступа и обработку ошибок.
+        - listitem [ref=e156]:
+          - generic [ref=e157]: "04"
+          - heading "Готовим к запуску" [level=3] [ref=e159]
+          - paragraph [ref=e160]: Согласуем порядок перехода, передаём документацию и обсуждаем, кто будет отвечать за дальнейшую поддержку.
+    - region "До начала проекта" [ref=e161]:
+      - heading "До начала проекта" [level=2] [ref=e162]
+      - generic [ref=e163]:
+        - group [ref=e164]:
+          - generic "Можно обратиться без технического задания?" [ref=e165] [cursor=pointer]
+          - paragraph [ref=e166]: "Да. Для первого разговора достаточно одного примера: кто выполняет задачу, чем пользуется сейчас и что должно измениться."
+        - group [ref=e167]:
+          - generic "Когда станет понятна стоимость?" [ref=e168] [cursor=pointer]
+        - group [ref=e169]:
+          - generic "Можно доработать существующую систему?" [ref=e170] [cursor=pointer]
+    - region "Получить оценку проекта" [ref=e171]:
+      - generic [ref=e172]:
+        - heading "Получить оценку проекта" [level=2] [ref=e173]
+        - paragraph [ref=e174]: "Опишите один сценарий: кто будет пользоваться системой и что человек должен суметь сделать. После уточнения деталей предложим состав первой версии и объясним, от чего зависят сроки и стоимость."
+      - form "Получить оценку проекта" [ref=e175]:
+        - paragraph [ref=e176]: Поля со звёздочкой обязательны.
+        - group [ref=e177]:
+          - generic [ref=e178]:
+            - generic [ref=e179]:
+              - generic [ref=e180]: Имя *
+              - textbox "Имя *" [ref=e181]
+            - generic [ref=e182]:
+              - generic [ref=e183]: Электронная почта *
+              - textbox "Электронная почта *" [ref=e184]
+          - generic [ref=e185]:
+            - generic [ref=e186]: Задача *
+            - textbox "Задача *" [ref=e187]:
+              - /placeholder: "Например: заказы приходят с сайта, а менеджер вручную переносит их в CRM. Хотим связать эти системы."
+            - generic [ref=e188]: От 20 до 5000 символов. Без конфиденциальных данных.
+          - group [ref=e189]:
+            - generic "Добавить сведения о проекте Необязательно" [ref=e190] [cursor=pointer]:
+              - text: Добавить сведения о проекте
+              - generic [ref=e191]: Необязательно
+            - option "Пока не знаю" [selected]
+            - option "IT-консалтинг"
+            - option "Разработка программного обеспечения"
+            - option "Автоматизация процессов"
+            - option "Системная интеграция"
+            - option "Искусственный интеллект"
+            - option "Техническое сопровождение"
+          - generic [ref=e193]:
+            - checkbox "Я соглашаюсь на обработку персональных данных в соответствии с политикой конфиденциальности." [ref=e194]
+            - generic [ref=e195]:
+              - text: Я соглашаюсь на обработку персональных данных в соответствии с
+              - link "политикой конфиденциальности" [ref=e196] [cursor=pointer]:
+                - /url: /privacy
+              - text: .
+          - button "Отправить запрос на оценку" [ref=e197] [cursor=pointer]
+  - contentinfo [ref=e200]:
+    - generic [ref=e201]:
+      - generic [ref=e202]:
+        - link "LYASKOVSKY ." [ref=e203] [cursor=pointer]:
+          - /url: /
+          - text: LYASKOVSKY
+          - generic [ref=e204]: .
+        - paragraph [ref=e205]: Заказная разработка для бизнеса
+      - navigation "Навигация в подвале" [ref=e206]:
+        - link "Услуги" [ref=e207] [cursor=pointer]:
+          - /url: /services
+        - link "Как работаем" [ref=e208] [cursor=pointer]:
+          - /url: /#approach
+        - link "Об агентстве" [ref=e209] [cursor=pointer]:
+          - /url: /about
+        - link "Контакты" [ref=e210] [cursor=pointer]:
+          - /url: /contacts
+      - link "Написать нам" [ref=e212] [cursor=pointer]:
+        - /url: /contacts
+    - generic [ref=e215]:
+      - generic [ref=e216]: © 2026 LYASKOVSKY
+      - link "Политика конфиденциальности" [ref=e217] [cursor=pointer]:
+        - /url: /privacy
+  - alert [ref=e218]

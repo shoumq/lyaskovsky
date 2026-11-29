@@ -6,7 +6,7 @@ import { usePathname } from 'next/navigation';
 export const links = [
   { label: 'Услуги', href: '/services' },
   { label: 'Как работаем', href: '/#approach' },
-  { label: 'Об агентстве', href: '/about' },
+  { label: 'О студии', href: '/about' },
   { label: 'Контакты', href: '/contacts' },
 ];
 

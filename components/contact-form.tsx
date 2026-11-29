@@ -148,7 +148,7 @@ export function ContactForm({ initialService = '' }: { initialService?: string }
         </div>
         {status === 'error' && <p role="alert" className="submit-error">Не удалось отправить запрос. Введённые данные сохранены в форме. Попробуйте ещё раз.</p>}
         <button className="button-dark submit-button" type="submit" disabled={status === 'sending'}>
-          {status === 'sending' ? 'Отправляем…' : status === 'error' ? 'Повторить отправку' : 'Отправить запрос на оценку'}
+          {status === 'sending' ? 'Отправляем…' : status === 'error' ? 'Повторить отправку' : 'Отправить заявку'}
           <ArrowUpRightIcon />
         </button>
       </fieldset>

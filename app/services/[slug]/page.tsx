@@ -94,7 +94,7 @@ export default async function ServicePage({ params }: Props) {
           <div>
             <p>{service.result}</p>
             <p>Для оценки расскажите, кто будет пользоваться системой, как сейчас устроена работа и какие сервисы уже используются.</p>
-            <ArrowLink href={estimateUrl}>Получить оценку проекта</ArrowLink>
+            <ArrowLink href={estimateUrl}>Обсудить проект</ArrowLink>
           </div>
         </div>
       </section>

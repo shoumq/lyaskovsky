@@ -4,7 +4,7 @@ import { founderBio } from '@/content';
 import { DeliveryJourney } from '@/components/delivery-journey';
 
 export const metadata: Metadata = {
-  title: 'О компании',
+  title: 'О студии',
   description: 'LYASKOVSKY помогает бизнесу принимать обоснованные технологические решения и внедрять программные системы.',
   alternates: { canonical: '/about' },
 };
@@ -28,9 +28,9 @@ export default function About() {
   return (
     <main id="main-content">
       <section className="page-hero shell">
-        <Label>О КОМПАНИИ</Label>
-        <h1>Системный взгляд на технологии.</h1>
-        <p>LYASKOVSKY - IT-консалтинг и разработка программного обеспечения для бизнеса.</p>
+        <Label>О СТУДИИ</Label>
+        <h1>Инженерный подход Андрея Лясковского</h1>
+        <p>LYASKOVSKY — студия заказной разработки. Работа над системой начинается с задачи бизнеса и условий, в которых ей предстоит работать.</p>
       </section>
 
       <section className="shell home-section home-split home-founder" aria-labelledby="about-founder">

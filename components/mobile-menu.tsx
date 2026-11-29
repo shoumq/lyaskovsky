@@ -10,7 +10,7 @@ import { isCurrentPage, links } from './navigation';
 export function HeaderEstimateLink() {
   return (
     <Link className="header-cta" href="/#estimate" onClick={() => dispatchConversion('estimate_clicked', 'header')}>
-      Получить оценку проекта <span aria-hidden="true"><ArrowUpRightIcon /></span>
+      Обсудить проект <span aria-hidden="true"><ArrowUpRightIcon /></span>
     </Link>
   );
 }
@@ -47,7 +47,7 @@ export function MobileMenu() {
       if ((event.target as HTMLElement).closest('a')) ref.current?.removeAttribute('open');
     }}>
       {links.map(({ label, href }) => <Link key={href} href={href} aria-current={isCurrentPage(pathname, href) ? 'page' : undefined}>{label}</Link>)}
-      <Link className="mobile-menu-cta" href="/#estimate" onClick={() => dispatchConversion('estimate_clicked', 'mobile_menu')}>Получить оценку проекта <span aria-hidden="true"><ArrowUpRightIcon/></span></Link>
+      <Link className="mobile-menu-cta" href="/#estimate" onClick={() => dispatchConversion('estimate_clicked', 'mobile_menu')}>Обсудить проект <span aria-hidden="true"><ArrowUpRightIcon/></span></Link>
     </nav>
   </details>;
 }
